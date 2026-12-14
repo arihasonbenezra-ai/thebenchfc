@@ -173,7 +173,7 @@
       <h1>Your club. Your say. <span class="g">Your bench.</span></h1>
       <p>The ultimate community for football fans. Score predictions, player picks, and stats for every match across 8 leagues.</p>
       <div class="hero-cta">
-        <a href="#app" class="btn-g">Join the waitlist</a>
+        <a href="https://apps.apple.com/us/app/the-bench-fc/id6789898993" class="btn-g">Download on the App Store</a>
         
       </div>
     </div>
@@ -208,17 +208,13 @@
 
   <section id="app" class="appsec">
     <div class="label">The app</div>
-    <h2 class="stitle">Launching September 2026</h2>
+    <h2 class="stitle">Live on the App Store</h2>
     <p class="sdesc">iOS. Free. Eight leagues. Every match.</p>
     <div class="appcard">
-      <div class="badge">In final testing</div>
-      <h3>Get early access</h3>
-      <p>Join the waitlist and be first to download when we launch.</p>
-      <form class="wform" id="wf">
-        <input type="email" placeholder="your@email.com" required id="ei">
-        <button type="submit" class="btn-g">Join</button>
-      </form>
-      <p id="ws" style="display:none;color:#A8FF35;margin-top:16px;font-size:14px;">You're on the list.</p>
+      <div class="badge">Available now</div>
+      <h3>Download The Bench</h3>
+      <p>Free on iPhone. No credit card. No ads. Pick your teams and you're in.</p>
+      <a href="https://apps.apple.com/us/app/the-bench-fc/id6789898993" class="btn-g">Download on the App Store</a>
     </div>
   </section>
 
@@ -231,12 +227,5 @@
     </div>
   </footer>
 
-  <script>
-    document.getElementById('wf').addEventListener('submit',function(e){
-      e.preventDefault(); fetch('https://srgragdpscuqooeedihd.supabase.co/rest/v1/bench_waitlist',{method:'POST',headers:{'Content-Type':'application/json','apikey':'sb_publishable_DCMzpUc7GEei9U-g9VrtZQ_EZLg6E58','Authorization':'Bearer sb_publishable_DCMzpUc7GEei9U-g9VrtZQ_EZLg6E58'},body:JSON.stringify({email:document.getElementById('ei').value})}).catch(function(){}); var email=document.getElementById('ei').value; fetch('https://umdhwsbyefxzlrcwhaip.supabase.co/rest/v1/bench_waitlist',{method:'POST',headers:{'Content-Type':'application/json','apikey':'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InVtZGh3c2J5ZWZ4emxyY3doYWlwIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NDkxNTIwODUsImV4cCI6MjA2NDcyODA4NX0.sb_publishable_3qr3zyBYlSnAy1FB5ah9kQ_9H1TM3W7','Authorization':'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InVtZGh3c2J5ZWZ4emxyY3doYWlwIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NDkxNTIwODUsImV4cCI6MjA2NDcyODA4NX0.sb_publishable_3qr3zyBYlSnAy1FB5ah9kQ_9H1TM3W7'},body:JSON.stringify({email:email})}).catch(function(){});
-      document.getElementById('wf').style.display='none';
-      document.getElementById('ws').style.display='block';
-    });
-  </script>
 </body>
 </html>
